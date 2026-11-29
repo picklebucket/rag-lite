@@ -1,0 +1,13 @@
+embedder_kind,embedder,chunking,retriever,chunks,hit@1,hit@3,hit@5,recall@5,mrr,mrr_paraphrase,ms_per_query
+lsa,tfidf-svd-256,section-200,bm25,44,0.833,0.967,0.967,0.967,0.883,0.595,0.7
+lsa,tfidf-svd-256,section-200,dense,44,0.833,0.933,0.967,0.95,0.892,0.643,3.0
+lsa,tfidf-svd-256,section-200,hybrid,44,0.833,0.967,0.967,0.967,0.894,0.643,3.6
+lsa,tfidf-svd-256,fixed-100,bm25,29,0.8,0.9,0.933,0.933,0.847,0.548,0.9
+lsa,tfidf-svd-256,fixed-100,dense,29,0.833,0.933,0.933,0.933,0.878,0.571,3.1
+lsa,tfidf-svd-256,fixed-100,hybrid,29,0.833,0.9,0.967,0.967,0.878,0.583,4.5
+lsa,tfidf-svd-256,fixed-200,bm25,16,0.8,0.933,0.967,0.967,0.869,0.619,0.6
+lsa,tfidf-svd-256,fixed-200,dense,16,0.867,0.967,0.967,0.967,0.906,0.595,3.5
+lsa,tfidf-svd-256,fixed-200,hybrid,16,0.833,0.967,0.967,0.967,0.894,0.619,4.1
+lsa,tfidf-svd-256,fixed-400,bm25,9,0.767,0.967,0.967,0.967,0.856,0.524,0.7
+lsa,tfidf-svd-256,fixed-400,dense,9,0.767,0.967,0.967,0.967,0.867,0.5,3.5
+lsa,tfidf-svd-256,fixed-400,hybrid,9,0.8,0.967,0.967,0.967,0.883,0.571,3.7
